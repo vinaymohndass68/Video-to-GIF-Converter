@@ -1,0 +1,5 @@
+{
+  "name": "Video to GIF Converter",
+  "description": "A client-side application that allows users to convert video files of any format into animated GIFs using the power of FFMPEG directly in the browser.",
+  "requestFramePermissions": []
+}
